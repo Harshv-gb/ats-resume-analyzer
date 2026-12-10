@@ -28,6 +28,7 @@ ats-resume-analyzer/
 ## 🚀 Run Locally
 
 git clone [https://github.com/](https://github.com/)<your-username>/ats-resume-analyzer.git
+
 cd ats-resume-analyzer
 python3 -m venv .venv
 source .venv/bin/activate
